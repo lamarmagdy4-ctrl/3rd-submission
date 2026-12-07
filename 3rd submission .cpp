@@ -143,6 +143,7 @@ int main() {
     cout << endl;
 
     // Section 3: Comparison tests
+
     int randomArray[] = {
         8,3,15,1,12,6,10,4,16,2,14,7,11,5,13,9
     };
